@@ -1,0 +1,8 @@
+@import 'tailwindcss';
+@import './base.css';
+@import './opening.css';
+@import './memories.css';
+@import './cards.css';
+@import './letter.css';
+@import './finale.css';
+@import './ui.css';

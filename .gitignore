@@ -1,0 +1,17 @@
+# whitelist: only the project itself goes to GitHub
+/*
+!/.github
+!/.gitignore
+!/src
+!/public
+!/scripts
+!/index.html
+!/package.json
+!/package-lock.json
+!/tsconfig.json
+!/vite.config.ts
+!/media-lock.json
+!/README.md
+!/DESIGN.md
+!/MEDIA_GUIDE.md
+!/TEST_LOG.md
